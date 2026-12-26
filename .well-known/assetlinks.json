@@ -22,5 +22,17 @@
         "EA:16:FC:ED:16:15:BB:A3:EC:06:C7:4D:94:5B:39:3A:30:0E:00:57:B2:7B:98:0C:94:2A:70:CC:74:5F:A8:91"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.danpc76.instrumentos",
+      "sha256_cert_fingerprints": [
+        "E1:96:67:5C:A6:0B:02:6C:1E:9C:14:C4:EA:7C:C1:FA:60:B4:5A:5B:A1:71:FF:17:B0:7C:B7:29:62:F5:F5:F3"
+      ]
+    }
   }
 ]

@@ -1,5 +1,5 @@
 // La página se pide primero a la red y queda una copia para usar sin señal. Los modelos llevan su versión en la dirección.
-const CACHE='valvulas-v1',BASE=['./','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','fonts/figtree.woff2','vis.js?v=43b95262'];
+const CACHE='valvulas-v1',BASE=['./','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','fonts/figtree.woff2','vis.js?v=f3a57e2e'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(BASE)));self.skipWaiting()});
 // Solo borra cachés propias: en este dominio también viven Notes, Voces, Motores e Instrumentos.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('valvulas-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
